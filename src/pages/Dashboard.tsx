@@ -22,7 +22,7 @@ export default function Dashboard(){
             className="bg-[rgba(255,255,255,0.2)] hover:bg-[rgba(255,255,255,0.1)] p-2 rounded m-1 cursor-pointer">Todos</li>
             <li className="bg-[rgba(255,255,255,0.2)] hover:bg-[rgba(255,255,255,0.1)] p-2 rounded m-1 cursor-pointer">Post</li>
             <li className="bg-[rgba(255,255,255,0.2)] hover:bg-[rgba(255,255,255,0.1)] p-2 rounded m-1 cursor-pointer">Comments</li>
-        </ul>
+        </ul>                                                               
     </BABox>
     <BABox></BABox>
         </BABox>
